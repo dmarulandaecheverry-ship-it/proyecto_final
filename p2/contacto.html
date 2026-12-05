@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contacto</title>
+    <link rel="stylesheet" href="css/contacto.css">
+</head>
+<body>
+    <!-- encabezado logo y menu de navegacion -->
+    <header>
+        <div class="logo">LOGO</div>
+        <nav>
+            <a href="inicio.html">Inicio</a>
+            <a href="#">Productos</a>
+            <a href="#">Servicios</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- titulo de la pagina -->
+    <section class="titulo-pagina">
+        <h1>Contactanos</h1>
+        <p>¿Tienes alguna duda? Escribenos y te responderemos lo antes posible</p>
+    </section>
+
+    <!--dos columnas: formulario, informacion de contacto y mapa  -->
+    <div class="contenedor">
+        <!-- formulario de contacto -->
+        <section class="formulario">
+        <h2>Envianos un formulario</h2>
+            <form>
+                <label for="nombre">Nombre</label>
+                <input type="text" name ="nombre" id="nombre">
+
+                <label for="correo">Correo</label>
+                <input type="text" name ="correo" id="correo">
+
+                <label for="asunto">Asunto</label>
+                <input type="text" name ="asunto" id="asunto"
+                >
+                <label for="mensaje">Mensaje</label>
+                <textarea name="mensaje" id="mensaje" rows="5"></textarea>
+            
+                <button type="submit">Enviar Mensaje</button>
+            </form>
+        </section>
+
+    <!-- informacion de contacto -->
+        <aside class="info-contacto">
+            <h2>Inforcmacion De Contacto</h2>
+            <p><strong>Direccion: </strong>Carrera 74 # 98-50</p>
+            <p><strong>Telefono: </strong>23857599</p>
+            <p><strong>Correo: </strong>dan@gmail.com</p>
+            <p><strong>Horario: </strong>lun a vier, 9:00 - 18:00</p>
+            <div class="mapa"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.066550379993!2d-75.57597782682222!3d6.25496299373353!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e4429ea035461d9%3A0xdb6954a57037a97d!2sBiblioteca%20Universidad%20de%20San%20Buenaventura%2C%20Medell%C3%ADn!5e0!3m2!1ses-419!2sco!4v1792250532226!5m2!1ses-419!2sco" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+        </aside>
+    </div>
+
+    <!-- pie de pagina -->
+
+    <footer>
+        <p>&copy; 2026 Mi Empresa  |  Terminos  |  Privacidad  |  Redes Sociales</p>
+    </footer>
+</body>
+</html>

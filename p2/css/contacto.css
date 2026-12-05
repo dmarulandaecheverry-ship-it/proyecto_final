@@ -1,0 +1,117 @@
+body{
+    font-family: monospace;
+    margin: 0;
+    color: rgb(255, 251, 251);
+    background-color:rgb(120, 114, 114);
+
+header{
+    padding: 15px 30px;
+    border-bottom: 2px solid #444444 ; /* es un bnorde y tiene las 4 posiciones */
+    overflow: hidden; /* para que el encabezado envuelva el menu flotgante */
+
+}
+}
+.logo{
+    float: left; /* el logo se va a la izquierda */
+    font-size: 32px;
+    font-weight: bold;
+}
+
+nav{
+    float: right;   /* el texto se va a la derecha */
+}
+nav a{
+    margin-left: 25px;
+    line-height: 28px; /* alinea el texto del logo y el menu */
+    color: #ffffff;
+    text-decoration: none;/* elimina la linea del hipervinculo (link) */
+}
+
+.titulo-pagina{
+    text-align: center;
+    margin: 30px 0px;
+}
+.titulo-pagina h1{
+    font-size: 36px 0px;
+    margin-bottom: 5px;
+}
+/* DOS COLUMNAS */
+.contenedor{
+    margin: 10px 30px 30px 30px;
+    overflow: hidden;
+}
+
+.formulario{
+    float: left;
+    width: 45%; /* ancho */
+    padding: 25px;
+    border: 2px solid #444444;
+    border-radius: 10px; /* redondea los angulos del contenedor */
+    box-sizing: border-box; /* evita el padding y el margen aumente el tamaño original */
+}
+
+/* informacion de contacto */
+
+.info-contacto{
+    float: right;
+    width: 45%;
+    padding: 25px;
+    border: 2px solid #444444;
+    border-radius: 10px;
+    box-sizing: border-box;
+
+}
+
+/* formulario */
+label{
+    display: block; /* cada etiqueta ocupa su propia linea */
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+input, textarea{
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #333333;
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+
+}
+
+button{
+    margin-top: 20px;
+    padding: 10px;
+    border: solid 2px white;
+    border-radius: 8px;
+    background-color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: aquamarine; /* muestra un color al pasar el mouse */
+
+}
+
+.info-contacto p{
+    margin-bottom: 18px;
+}
+
+.mapa{
+    height: 360px;
+    line-height: 360px;
+    margin-top: 20px;
+    border: 2px solid white;
+    border-radius: 6px;
+    color: white;
+}
+
+footer{
+    clear: both;  /* el pie baja desde las columnas */
+    padding: 25px;
+    text-align: center;
+    background-color: rgb(96, 95, 95);
+    border-top: 2px solid #444444;
+    margin-top: 25px;
+}
