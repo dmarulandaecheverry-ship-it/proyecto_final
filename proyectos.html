@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyectos | Dayana Marulanda</title>
+    <link href="./css/styles.css" rel="stylesheet">
+</head>
+
+<body class="w-full overflow-x-hidden bg-slate-950 text-white font-sans antialiased">
+
+<!-- NAVBAR -->
+<header class="sticky top-0 z-50 border-b border-white/10 bg-slate-950/80 backdrop-blur">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6">
+
+    <a href="index.html" class="text-2xl font-extrabold">
+        D<span class="text-indigo-500">M</span>
+    </a>
+
+    <!-- Enlaces (tablet y pantallas grandes) -->
+    <ul class="hidden items-center gap-8 text-sm text-slate-300 md:flex">
+        <li><a href="index.html" class="transition hover:text-white">Sobre mí</a></li>
+        <li><a href="proyectos.html" class="font-semibold text-white">Proyectos</a></li>
+        <li><a href="contacto.html" class="transition hover:text-white">Contacto</a></li>
+    </ul>
+
+    <div class="flex items-center gap-3">
+        <a href="images/cv.pdf" download
+        class="inline-flex items-center gap-2 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold transition hover:bg-indigo-500">
+        ⬇ CV
+        </a>
+
+        <!-- Botón hamburguesa (solo celular) -->
+        <button id="menu-btn" aria-label="Abrir menú"
+                class="rounded-lg border border-white/20 px-3 py-2 text-lg md:hidden">
+        ☰
+        </button>
+    </div>
+    </nav>
+
+    <!-- Menú desplegable (solo celular) -->
+    <div id="mobile-menu" class="hidden border-t border-white/10 md:hidden">
+    <ul class="flex flex-col gap-4 px-6 py-4 text-slate-300">
+        <li><a href="index.html" class="block hover:text-white">Sobre mí</a></li>
+        <li><a href="proyectos.html" class="block font-semibold text-white">Proyectos</a></li>
+        <li><a href="contacto.html" class="block hover:text-white">Contacto</a></li>
+    </ul>
+    </div>
+</header>
+
+<main class="mx-auto max-w-6xl px-4 py-10 sm:px-6 md:py-16">
+
+    <!-- TÍTULO DE LA PÁGINA -->
+    <section class="text-center">
+        <h1 class="text-4xl font-extrabold sm:text-5xl">
+        Mis <span class="text-indigo-500">proyectos</span>
+        </h1>
+        <p class="mx-auto mt-4 max-w-xl text-slate-400">
+        Aquí encontrarás los proyectos que he desarrollado. Haz clic en cualquiera para verlo funcionando.
+        </p>
+    </section>
+
+    <!-- LISTA DE PROYECTOS -->
+    <section class="mt-12">
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+        <!-- p1: Nexo -->
+            <a href="p1/index.html" target="_blank"
+                class="block rounded-xl border border-white/10 bg-white/5 p-3 transition hover:-translate-y-1 hover:border-indigo-500/50">
+            <img src="images/nexo.png" alt="Nexo"
+                class="h-40 w-full rounded-lg object-cover">
+
+        <div class="px-2 pb-2 pt-4">
+            <h2 class="text-lg font-semibold">Nexo</h2>
+            <p class="mt-1 text-sm text-slate-400">
+            Tienda en línea de anime con identidad de marca propia, catálogo de productos y diseño moderno.
+            </p>
+
+            <div class="mt-4 flex flex-wrap gap-2 text-xs font-semibold">
+                <span class="rounded border border-orange-500/60 px-2 py-1 text-orange-400">HTML</span>
+                <span class="rounded border border-blue-500/60 px-2 py-1 text-blue-400">CSS</span>
+                <span class="rounded border border-yellow-500/60 px-2 py-1 text-yellow-400">JS</span>
+            </div>
+        </div>
+        </a>
+
+        <!-- p2: App inmobiliaria -->
+        <a href="p2/index.html" target="_blank"
+            class="block rounded-xl border border-white/10 bg-white/5 p-3 transition hover:-translate-y-1 hover:border-indigo-500/50">
+                <img src="images/app.png" alt="App inmobiliaria"
+                    class="h-40 w-full rounded-lg object-cover">
+
+        <div class="px-2 pb-2 pt-4">
+            <h2 class="text-lg font-semibold">App inmobiliaria</h2>
+            <p class="mt-1 text-sm text-slate-400">
+            Interfaz web para una inmobiliaria con catálogo de propiedades, diseño responsive y navegación sencilla.
+            </p>
+
+        <div class="mt-4 flex flex-wrap gap-2 text-xs font-semibold">
+            <span class="rounded border border-orange-500/60 px-2 py-1 text-orange-400">HTML</span>
+            <span class="rounded border border-blue-500/60 px-2 py-1 text-blue-400">CSS</span>
+            <span class="rounded border border-yellow-500/60 px-2 py-1 text-yellow-400">JS</span>
+            </div>
+        </div>
+        </a>
+
+        <!-- p3: EcoVida -->
+        <a href="p3/index3.html" target="_blank"
+            class="block rounded-xl border border-white/10 bg-white/5 p-3 transition hover:-translate-y-1 hover:border-indigo-500/50">
+                <img src="images/ecoVida.png" alt="EcoVida"
+                    class="h-40 w-full rounded-lg object-cover">
+
+        <div class="px-2 pb-2 pt-4">
+            <h2 class="text-lg font-semibold">EcoVida</h2>
+            <p class="mt-1 text-sm text-slate-400">
+            Página web sobre ahorro y hábitos sostenibles, con información clara y un diseño limpio y amigable.
+            </p>
+
+        <div class="mt-4 flex flex-wrap gap-2 text-xs font-semibold">
+            <span class="rounded border border-orange-500/60 px-2 py-1 text-orange-400">HTML</span>
+            <span class="rounded border border-blue-500/60 px-2 py-1 text-blue-400">CSS</span>
+        </div>
+        </div>
+        </a>
+
+        <!-- p4: D&Y -->
+        <a href="p4/index.html" target="_blank"
+            class="block rounded-xl border border-white/10 bg-white/5 p-3 transition hover:-translate-y-1 hover:border-indigo-500/50">
+                <img src="images/d&y.png" alt="D&Y"
+                    class="h-40 w-full rounded-lg object-cover">
+
+        <div class="px-2 pb-2 pt-4">
+            <h2 class="text-lg font-semibold">D&amp;Y</h2>
+            <p class="mt-1 text-sm text-slate-400">
+            Proyecto de animación web con efectos y transiciones que dan vida a la interfaz.
+            </p>
+
+            <div class="mt-4 flex flex-wrap gap-2 text-xs font-semibold">
+                <span class="rounded border border-orange-500/60 px-2 py-1 text-orange-400">HTML</span>
+                <span class="rounded border border-blue-500/60 px-2 py-1 text-blue-400">CSS</span>
+            </div>
+        </div>
+        </a>
+
+        <!-- p5: Cafetería -->
+        <a href="p5/cafeteria.html" target="_blank"
+            class="block rounded-xl border border-white/10 bg-white/5 p-3 transition hover:-translate-y-1 hover:border-indigo-500/50">
+                <img src="images/cafeteria.png" alt="App cafetería"
+                    class="h-40 w-full rounded-lg object-cover">
+
+        <div class="px-2 pb-2 pt-4">
+            <h2 class="text-lg font-semibold">App cafetería</h2>
+            <p class="mt-1 text-sm text-slate-400">
+            Página web para una cafetería con menú, ambiente acogedor y diseño adaptable a cualquier pantalla.
+            </p>
+
+        <div class="mt-4 flex flex-wrap gap-2 text-xs font-semibold">
+                <span class="rounded border border-orange-500/60 px-2 py-1 text-orange-400">HTML</span>
+                <span class="rounded border border-blue-500/60 px-2 py-1 text-blue-400">CSS</span>
+        </div>
+        </div>
+        </a>
+
+        <!-- p6: Portafolio rosa -->
+        <a href="p6/index.html" target="_blank"
+            class="block rounded-xl border border-white/10 bg-white/5 p-3 transition hover:-translate-y-1 hover:border-indigo-500/50">
+                <img src="images/portafolio rosa.png" alt="Portafolio rosa"
+                    class="h-40 w-full rounded-lg object-cover">
+
+        <div class="px-2 pb-2 pt-4">
+            <h2 class="text-lg font-semibold">Portafolio rosa</h2>
+            <p class="mt-1 text-sm text-slate-400">
+            Portafolio personal en tonos rosados, con presentación de mi perfil y un diseño delicado y moderno.
+            </p>
+
+            <div class="mt-4 flex flex-wrap gap-2 text-xs font-semibold">
+                <span class="rounded border border-orange-500/60 px-2 py-1 text-orange-400">HTML</span>
+                <span class="rounded border border-blue-500/60 px-2 py-1 text-blue-400">CSS</span>
+            </div>
+        </div>
+        </a>
+
+    </div>
+    </section>
+
+</main>
+
+<!-- Script del menú hamburguesa -->
+    <script>
+    const btn = document.getElementById("menu-btn");
+    const menu = document.getElementById("mobile-menu");
+    btn.addEventListener("click", () => menu.classList.toggle("hidden"));
+    </script>
+
+
+
+</body>
+</html>

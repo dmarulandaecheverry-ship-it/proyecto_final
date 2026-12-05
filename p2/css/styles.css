@@ -1,0 +1,38 @@
+/* TOKENS: portables a cualquier stack (variables CSS con prefijo --hb-) */
+:root{
+  --hb-navy:#0B2545; --hb-navy-2:#13315C; --hb-bg:#F1F4F8; --hb-ink:#1B2430;
+  --hb-green:#13A36B; --hb-red:#C8383A; --hb-radius:14px;
+  --hb-shadow:0 2px 10px rgba(11,37,69,.08);
+  --hb-serif:Georgia,"Times New Roman",serif;
+}
+body{background:var(--hb-bg);color:var(--hb-ink);padding-top:64px;padding-bottom:76px;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,.hb-brand,.hb-big{font-family:var(--hb-serif)}
+:focus-visible{outline:3px solid #7FB3FF;outline-offset:2px}
+.hb-topnav{background:var(--hb-navy)}
+.hb-brand{font-size:1.4rem;letter-spacing:.3px}
+.hb-main{max-width:1000px}
+.view{display:none}.view.active{display:block}
+.hb-card{background:#fff;border-radius:var(--hb-radius);box-shadow:var(--hb-shadow)}
+.hb-label{font-size:.85rem;color:#5B6676}
+.hb-big{font-size:2rem;color:var(--hb-navy)}
+/* Hero con trama de plano arquitectónico (CSS puro) */
+.hb-hero{color:#fff;border-radius:var(--hb-radius);padding:2rem 1.5rem;
+  background-color:var(--hb-navy);
+  background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);
+  background-size:28px 28px}
+.hb-hero h1{font-size:1.9rem;max-width:18ch}
+.btn-hb{background:var(--hb-navy);color:#fff}.btn-hb:hover{background:var(--hb-navy-2);color:#fff}
+.prop-thumb{height:110px;display:flex;align-items:center;justify-content:center;font-size:2.4rem;border-radius:var(--hb-radius) var(--hb-radius) 0 0;background:#DCE6F2}
+.prop-price{color:var(--hb-green);font-weight:700}
+.fav-btn[aria-pressed="true"]{color:var(--hb-red);border-color:var(--hb-red)}
+/* Gráfico de barras con CSS */
+.bar-row{display:flex;align-items:center;gap:.5rem;margin:.4rem 0;font-size:.9rem}
+.bar-row span:first-child{width:90px}
+.bar{height:14px;background:var(--hb-navy);border-radius:7px}
+/* BottomNav */
+.hb-bottomnav{display:flex;background:#fff;border-top:1px solid #D8DFE8;z-index:1030;padding:.3rem 0}
+.hb-bottomnav button{flex:1;background:none;border:0;display:flex;flex-direction:column;align-items:center;font-size:.72rem;color:#5B6676;padding:.3rem 0}
+.hb-bottomnav button span{font-size:1.25rem}
+.hb-bottomnav button.active{color:var(--hb-navy);font-weight:700}
+.navbar .nav-link.active{color:#fff;border-bottom:2px solid var(--hb-green)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sitio web corporativo de NEXO. Personaliza este texto con la descripción de tu empresa.">
+  <meta name="theme-color" content="#0b0b0d">
+  <title>Clientes | NEXO</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="clientes">
+
+  <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-sidebar">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="sidebar-overlay" aria-hidden="true"></div>
+  <aside class="sidebar" id="site-sidebar" aria-label="Navegación principal">
+    <a class="sidebar__brand" href="index.html" aria-label="NEXO, inicio">
+      <span class="sidebar__brand-mark">N</span><span>NE<span>XO</span></span>
+    </a>
+    <nav class="sidebar__nav">
+        <a class="sidebar__link" href="index.html" data-page="inicio"><span class="sidebar__icon" aria-hidden="true">⌂</span>Inicio</a>
+        <a class="sidebar__link" href="nosotros.html" data-page="nosotros"><span class="sidebar__icon" aria-hidden="true">◈</span>Nosotros</a>
+        <a class="sidebar__link" href="productos.html" data-page="productos"><span class="sidebar__icon" aria-hidden="true">▦</span>Productos</a>
+        <a class="sidebar__link" href="clientes.html" data-page="clientes"><span class="sidebar__icon" aria-hidden="true">◎</span>Clientes</a>
+        <a class="sidebar__link" href="contacto.html" data-page="contacto"><span class="sidebar__icon" aria-hidden="true">✉</span>Contacto</a>
+    </nav>
+    <div class="sidebar__bottom">© <span data-current-year></span> NEXO. Todos los derechos reservados.</div>
+  </aside>
+  <main class="site-main">
+
+    <section class="page-heading">
+      <div class="container">
+        <span class="section__eyebrow">Experiencias reales</span>
+        <h1 class="page-heading__title">La confianza se construye <span>juntos.</span></h1>
+        <p class="page-heading__text">Conoce las opiniones de los fans que ya han comprado en Nexo.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__eyebrow">Testimonios</span>
+          <h2 class="section__title">Lo que dicen nuestros clientes.</h2>
+        </header>
+        <div class="testimonial-wrap reveal">
+          <article class="testimonial" aria-live="polite">
+            <p class="testimonial__quote" id="testimonial-quote">“Un equipo comprometido, creativo y muy profesional.”</p>
+            <p class="testimonial__author" id="testimonial-author">Carolina Mesa</p>
+            <span class="testimonial__role" id="testimonial-role">Empresa / cargo</span>
+          </article>
+          <div class="carousel-controls">
+            <button class="carousel-controls__button" id="testimonial-prev" type="button" aria-label="Testimonio anterior">←</button>
+            <div class="carousel-controls__dots" id="testimonial-dots" aria-label="Seleccionar testimonio"></div>
+            <button class="carousel-controls__button" id="testimonial-next" type="button" aria-label="Testimonio siguiente">→</button>
+          </div>
+        </div>
+        <div class="section__header reveal" style="margin-top:85px">
+          <span class="section__eyebrow">Han confiado en nosotros</span>
+          <h2 class="section__title">Nuestros clientes.</h2>
+          <p class="section__text">Gracias a ellos, nuestra pasión por el anime sigue creciendo.</p>
+        </div>
+        <div class="client-logos reveal">
+  <!-- Reemplaza PEGA_AQUI_TU_LINK por el enlace de la foto de cada persona -->
+        <div class="client-logo">
+          <img src="https://i.pinimg.com/originals/6e/19/22/6e1922f050c06def4deb278a75f7de31.jpg" alt="Natalia Andrea">
+          <span>Natalia Andrea</span>
+        </div>
+        <div class="client-logo">
+          <img src="https://i.pinimg.com/474x/3c/13/98/3c139858ade16fe6bf2b3c8f7f2cd0fd.jpg?nii=t" alt="Camilo Sanchez">
+          <span>Camilo Sanchez</span>
+        </div>
+        <div class="client-logo">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq5_Jqyj2wCFg4_AD4RYc74RDCVFt0YbH370AK0Wn3Ww&s=10" alt="Andres Callejas">
+          <span>Andres Callejas</span>
+        </div>
+        <div class="client-logo">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCDqJUFuXQEWqEeSafu4-HQkovfcjexs2h7DXk9D_wRg&s=10" alt="Mateo Porras">
+          <span>Mateo Porras</span>
+        </div>
+      </div>
+    </section>
+
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p class="footer__text">© <span data-current-year></span> NEXO</p>
+        <div class="footer__links">
+          <a href="nosotros.html">Nosotros</a><a href="productos.html">Productos</a><a href="contacto.html">Contacto</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>

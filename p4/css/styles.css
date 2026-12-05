@@ -1,0 +1,358 @@
+/* reser basico */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* bloquiar el scroll de la pagina genartl */
+html,body {
+    height: 100%;
+    overflow: hidden;
+    background-color: #eff1f4;
+    color: #000000;
+}
+
+.tab-input{
+    display: none;
+}
+
+header {
+    position: fixed; /* ? por default es static, relative, absolute,  */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background-color: #1e293b;
+    color: white;
+    z-index: 100;
+    padding: 0 20px;
+    box-shadow: 0 2px rgba(255,55,0,0.5);
+}
+
+.logo-area{
+    float: left;
+    height: 100%;
+    display: inline-flex;
+    align-items: center; /* ? alinea elementos */
+    gap: 15px; 
+}
+
+.logo-area img{
+    width: 45px;
+    height: 45px;
+    border-radius: 50px;
+    object-fit: cover;
+    border: 2px solid #38bdf8;
+}
+
+.logo-area h1{
+    font-family: 1.2rem; /* ?  em y rem son medida equivalentes 1 em 16px */
+    font-weight: 600;
+}
+
+.header-info{
+    float: right;
+    height: 100%;
+    line-height: 70px;
+    font-size: 0.9rem;
+    color: white;
+}
+.app-container{
+    position: absolute;
+    top: 70px;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+}
+
+aside{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 260px;
+    background-color: #acdaf6;
+    border-right: 1px solid #e2e8f0;
+    padding: 20px 0;
+    overflow-y: auto;
+}
+
+aside h3{
+    font-size: 0.9rem;
+    text-transform: uppercase;/* mayusculas-- lowercase minuscula */
+    letter-spacing: 1px;/* espacio entre las letras */
+    color: #000000;
+    padding: 0 20px 10px 20px;
+
+}
+
+.tab-label{
+    display: block;
+    padding: 12px 20px;
+    color: #475569;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    user-select: none;
+    border-left: 4px solid transparent;
+    transition: all0.2s ease;
+}
+
+.tab-label:hover{
+    background-color: white;
+    color: crimson;
+    border-left: 4px solid black;
+}
+
+main{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 260px;
+    right: 0;
+    background-color: white;
+    padding: 30px;
+    overflow-y: auto;
+}
+
+.content-panel{
+    display: none;
+    background-color:#EAF6FF;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px -1px transparent;
+    max-width: 900px;
+}
+
+.content-panel h2{
+    color: black;
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+.content-panel p{
+    color: black;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* SELECTORES DE ESTADO (CAMBIO DE VISTAS) */
+/* ESTILO PARA EL BOTON EN EL MENÚ LATERAL */
+/*SELECTORES DE ESTADO (CAMBIO DE VISTAS) */
+/* ESTILO PARA EL BOTON EN EL MENÚ LATERAL */
+
+
+#tab-inicio:checked ~ .app-container aside label[for="tab-inicio"],
+#tab-nosotros:checked ~ .app-container aside label[for="tab-nosotros"],
+#tab-servicios:checked ~ .app-container aside label[for="tab-servicios"],
+#tab-productos:checked ~ .app-container aside label[for="tab-productos"],
+#tab-contacto:checked ~ .app-container aside label[for="tab-contacto"]
+{
+    background-color: rgb(81, 182, 255);
+    color: rgb(0, 0, 0);
+    border-left-color: crimson;
+}
+
+#tab-inicio:checked ~ .app-container main #panel-inicio,
+#tab-servicios:checked ~ .app-container main #panel-servicios,
+#tab-nosotros:checked ~ .app-container main #panel-nosotros,
+#tab-productos:checked ~ .app-container main #panel-productos,
+#tab-contacto:checked ~ .app-container main #panel-contacto
+{
+    display: block;
+
+}
+
+
+
+
+/* *trabajo */
+
+.practica, .teoria {
+    width: 350px;
+    border: 2px solid rgb(0, 225, 255);
+    padding: 8px;
+    margin: 19px;
+    border-radius: 10px;
+    text-align: center;
+    background-color: white;
+}
+.practica h3, .teoria h4{
+    font-size: x-large;
+    font-weight: bold;
+}
+
+.content-panel {
+    text-align: center;
+}
+
+.practica, .teoria {
+    display: inline-block;
+    vertical-align: top;
+}
+
+.practica img, .teoria img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    margin: auto;
+}
+
+.mision, .vision{
+    width: 350px;
+    border: 2px solid rgb(0, 225, 255);
+    background-color: white;
+    padding: 8px;
+    margin: 20px;
+    border-radius: 10px;
+    text-align: center;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.vision h3, .mision h4{
+    font-size: x-large;
+    font-weight: bold;
+}
+
+.fotos {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    text-align: center;
+    margin: 10px;
+}
+
+.foto1 img, .foto2 img, .foto3 img{
+    width: 100px;
+    height: 100px;
+    margin: 20px;
+    border-radius: 50px;
+    object-fit: cover;
+    border: 2px solid #38bdf8;
+}
+
+h5 {
+    font-size: x-large;
+    font-weight: bold;
+}
+
+
+.cuadros {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    width: 500px;
+    margin: auto;
+}
+
+.fiesta, .Juegos, .Talleres, .Deportes {
+    width: 220px;
+    border: 2px solid #38bdf8;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+}
+
+.cuadros h6{
+    font-size: x-large;
+    font-weight: bold;
+}
+
+.fiesta img, .Juegos img, .Talleres img, .Deportes img {
+    width: 150px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+
+.productos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    width: 500px;
+    margin: auto;
+}
+
+.kit-fiesta, .kit-juegos, .kit-deportivo, .kit-creativo {
+    width: 220px;
+    border: 2px solid #38bdf8;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+}
+
+.productos img {
+    width: 150px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.contacto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    width: 800px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: #EAF6FF;
+    border-radius: 20px;
+}
+
+.info-contacto {
+    width: 40%;
+    padding: 15px;
+    text-align: center;
+}
+
+.info-contacto h2 {
+    color: #2196C9;
+}
+
+.formulario {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px;
+    background-color: #FFFFFF;
+    border-radius: 15px;
+}
+
+.formulario h2 {
+    text-align: center;
+    color: #2196C9;
+}
+
+.formulario input,
+.formulario textarea {
+    padding: 12px;
+    border: 1px solid #A9D8F5;
+    border-radius: 8px;
+    outline: none;
+}
+
+.formulario textarea {
+    height: 100px;
+    resize: none;
+}
+
+.formulario button {
+    padding: 12px;
+    background-color: #2196C9;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}

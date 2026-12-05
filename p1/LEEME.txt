@@ -1,0 +1,28 @@
+PLANTILLA WEB ROJO + NEGRO
+==========================
+
+1. Abre la carpeta y haz doble clic en index.html para ver el sitio.
+2. Edita los textos de cada archivo HTML y reemplaza NEXO por el nombre de tu empresa.
+3. Las imágenes de ejemplo están en la carpeta images/. Son marcadores visuales para que el diseño no quede vacío.
+4. Para colocar tus imágenes:
+   - Busca el comentario IMAGEN en el HTML.
+   - Cambia el valor de src="images/archivo.svg" por tu enlace.
+   - Ejemplo: src="https://tusitio.com/mi-foto.jpg"
+   - También puedes guardar tus archivos en images/ y usar src="images/mi-foto.jpg".
+5. En productos.html hay seis tarjetas listas. Puedes duplicar una tarjeta para agregar más productos.
+6. En contacto.html cambia teléfono, correo, dirección y el enlace del iframe del mapa.
+7. En js/main.js puedes editar los tres testimonios del carrusel.
+8. El formulario solo valida los datos en el navegador. No envía correos ni guarda información.
+
+ESTRUCTURA
+----------
+index.html
+nosotros.html
+productos.html
+clientes.html
+contacto.html
+css/styles.css
+js/main.js
+images/ (marcadores de imágenes reemplazables)
+
+Tecnologías: HTML5, CSS3 y JavaScript vanilla. No usa frameworks ni librerías.

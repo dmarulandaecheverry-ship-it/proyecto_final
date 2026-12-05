@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Dayana Marulanda</title>
+    <link href="./css/styles.css" rel="stylesheet">
+</head>
+
+<body class="w-full overflow-x-hidden bg-slate-950 text-white font-sans antialiased">
+
+<!--! barra de navegación --> 
+<header class="sticky top-0 z-50 border-b border-white/10 bg-slate-950/80 backdrop-blur">
+
+    <!--! Contenedor -->
+    <nav class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6">
+        <!-- !logo  -->
+        <a href="index.html" class="text-2xl font-extrabold">
+            D<span class="text-indigo-500">M</span>
+        </a>
+
+        <!--! Enlaces -->
+        <ul class="hidden items-center gap-8 text-sm text-slate-300 md:flex">
+            <li><a href="index.html" class="transition hover:text-white">Sobre mí</a></li>
+            <li><a href="proyectos.html" class="transition hover:text-white">Proyectos</a></li>
+
+            <!--* Página actual: se ve en blanco y en negrita para saber dónde estoy -->
+            <li><a href="contacto.html" class="font-semibold text-white">Contacto</a></li>
+        </ul>
+
+        <!--! Botón del CV y botón hamburguesa -->
+        <div class="flex items-center gap-3">
+
+        <!--* Descarga la hoja de vida -->
+        <a href="images/cv.pdf" download
+        class="inline-flex items-center gap-2 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold transition hover:bg-indigo-500">
+        ⬇ CV
+        </a>
+
+        <!--* Botón hamburguesa (solo celular) -->
+        <button id="menu-btn" aria-label="Abrir menú"
+                class="rounded-lg border border-white/20 px-3 py-2 text-lg md:hidden">
+        ☰
+        </button>
+    </div>
+    </nav>
+
+    <!--! Menú desplegable-->
+    <div id="mobile-menu" class="hidden border-t border-white/10 md:hidden">
+        <ul class="flex flex-col gap-4 px-6 py-4 text-slate-300">
+            <li><a href="index.html" class="block hover:text-white">Sobre mí</a></li>
+            <li><a href="proyectos.html" class="block hover:text-white">Proyectos</a></li>
+
+            <!--* Página actual -->
+            <li><a href="contacto.html" class="block font-semibold text-white">Contacto</a></li>
+        </ul>
+    </div>
+</header>
+
+<!--! CONTENIDO PRINCIPAL -->
+<main class="mx-auto max-w-6xl px-4 py-10 sm:px-6 md:py-16">
+
+    <!--! TÍTULO DE LA PÁGINA: invita a escribirme -->
+    <section class="text-center">
+    <h1 class="text-4xl font-extrabold sm:text-5xl">
+        Hablemos <span class="text-indigo-500">juntas</span>
+    </h1>
+    <p class="mx-auto mt-4 max-w-xl text-slate-400">
+        ¿Tienes una idea, una oferta o quieres saber más sobre mis proyectos?
+        Escríbeme y te respondo lo antes posible.
+    </p>
+    </section>
+
+    <!--! Cuadrícula-->
+    <section class="mt-12 grid gap-8 md:grid-cols-2">
+
+    <!--! Columna izquierda-->
+    <div class="space-y-4">
+
+        <!--* Correo: "mailto:" abre la app de correo con mi dirección -->
+        <a href="mailto:dmarulandaecheverry@gmail.com"
+        class="flex items-center gap-4 rounded-xl border border-white/10 bg-white/5 p-4 transition hover:border-indigo-500/50">
+        <span class="flex h-12 w-12 items-center justify-center rounded-lg bg-indigo-600/20 text-2xl">✉️</span>
+        <div>
+            <p class="text-sm text-slate-400">Correo</p>
+            <p class="font-semibold">dmarulandaecheverry@gmail.com</p>
+        </div>
+        </a>
+
+        <!--* WhatsApp: "wa.me" abre un chat con mi número; target="_blank" lo abre en pestaña nueva -->
+        <a href="https://wa.me/573147191673" target="_blank" rel="noopener noreferrer"
+        class="flex items-center gap-4 rounded-xl border border-white/10 bg-white/5 p-4 transition hover:border-indigo-500/50">
+        <span class="flex h-12 w-12 items-center justify-center rounded-lg bg-indigo-600/20 text-2xl">📱</span>
+        <div>
+            <p class="text-sm text-slate-400">WhatsApp</p>
+            <p class="font-semibold">+57 314 719 1673</p>
+        </div>
+        </a>
+
+        <!--* GitHub: lleva a mi perfil con los repositorios -->
+        <a href="https://github.com/dmarulandaecheverry-ship-it" target="_blank" rel="noopener noreferrer"
+        class="flex items-center gap-4 rounded-xl border border-white/10 bg-white/5 p-4 transition hover:border-indigo-500/50">
+        <span class="flex h-12 w-12 items-center justify-center rounded-lg bg-indigo-600/20 text-2xl">💻</span>
+        <div>
+            <p class="text-sm text-slate-400">GitHub</p>
+            <p class="font-semibold">dmarulandaecheverry-ship-it</p>
+        </div>
+        </a>
+
+        <!--* LinkedIn: lleva a mi perfil profesional -->
+        <a href="https://www.linkedin.com/in/tu-perfil" target="_blank" rel="noopener noreferrer"
+        class="flex items-center gap-4 rounded-xl border border-white/10 bg-white/5 p-4 transition hover:border-indigo-500/50">
+        <span class="flex h-12 w-12 items-center justify-center rounded-lg bg-indigo-600/20 text-2xl">🔗</span>
+        <div>
+            <p class="text-sm text-slate-400">LinkedIn</p>
+            <p class="font-semibold">Dayana Marulanda</p>
+        </div>
+        </a>
+
+        <!--* Ubicación-->
+        <div class="flex items-center gap-4 rounded-xl border border-white/10 bg-white/5 p-4">
+        <span class="flex h-12 w-12 items-center justify-center rounded-lg bg-indigo-600/20 text-2xl">📍</span>
+        <div>
+            <p class="text-sm text-slate-400">Ubicación</p>
+            <p class="font-semibold">Medellín, Colombia</p>
+        </div>
+        </div>
+
+    </div>
+
+    <!--!  formulario -->
+    <form id="form-whatsapp"
+            class="space-y-5 rounded-xl border border-white/10 bg-white/5 p-6">
+
+        <!--* Campo nombre-->
+        <div>
+        <label for="nombre" class="mb-2 block text-sm font-medium text-slate-300">Nombre</label>
+        <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre"
+                class="w-full rounded-lg border border-white/10 bg-slate-900 px-4 py-3 text-white placeholder-slate-500 outline-none transition focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/40">
+        </div>
+
+        <!--* Campo correo: -->
+        <div>
+        <label for="correo" class="mb-2 block text-sm font-medium text-slate-300">Correo</label>
+        <input type="email" id="correo" name="correo" required placeholder="tucorreo@ejemplo.com"
+                class="w-full rounded-lg border border-white/10 bg-slate-900 px-4 py-3 text-white placeholder-slate-500 outline-none transition focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/40">
+        </div>
+
+        <!--* Campo mensaje -->
+        <div>
+        <label for="mensaje" class="mb-2 block text-sm font-medium text-slate-300">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Cuéntame en qué te puedo ayudar..."
+                    class="w-full resize-none rounded-lg border border-white/10 bg-slate-900 px-4 py-3 text-white placeholder-slate-500 outline-none transition focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/40"></textarea>
+        </div>
+
+        <!--* Botón que envía el formulario -->
+        <button type="submit"
+                class="w-full rounded-lg bg-indigo-600 px-6 py-3 font-semibold transition hover:bg-indigo-500">
+        Enviar por WhatsApp →
+        </button>
+
+    </form>
+
+    </section>
+
+</main>
+
+<!--! Script del menú hamburguesa -->
+<script>
+    // Guarda en variables el botón (☰) y el menú desplegable usando su id
+    const btn = document.getElementById("menu-btn");
+    const menu = document.getElementById("mobile-menu");
+
+    // Al hacer clic, "toggle" quita la clase "hidden" si la tiene (muestra el menú) o la pone si no la tiene (lo oculta)
+    btn.addEventListener("click", () => menu.classList.toggle("hidden"));
+</script>
+
+<!--! Script del formulario → WhatsApp -->
+<script>
+    // Guarda el formulario y el número de WhatsApp (con código de país, sin el +)
+    const formulario = document.getElementById("form-whatsapp");
+    const numero = "573147191673"; 
+
+    // Cuando se envía el formulario...
+    formulario.addEventListener("submit", (e) => {
+
+    // Evita que la página se recargue (comportamiento normal del formulario)
+    e.preventDefault();
+
+    // Lee lo que escribió la persona; trim() quita los espacios sobrantes al inicio y al final
+    const nombre = document.getElementById("nombre").value.trim();
+    const correo = document.getElementById("correo").value.trim();
+    const mensaje = document.getElementById("mensaje").value.trim();
+
+    // Arma el texto del mensaje; \n es un salto de línea
+    const texto =
+        `Hola, soy ${nombre}.\n` +
+        `Mi correo: ${correo}\n\n` +
+        `${mensaje}`;
+
+    // Crea el enlace de WhatsApp; encodeURIComponent convierte espacios y tildes para que el enlace funcione
+    const url = `https://wa.me/${numero}?text=${encodeURIComponent(texto)}`;
+
+    // Abre WhatsApp en una pestaña nueva con el mensaje ya escrito
+    window.open(url, "_blank");
+    });
+</script>
+
+</body>
+</html>
